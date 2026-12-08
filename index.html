@@ -1,0 +1,2600 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edoardo Montanari — Manuali Operativi di Pianificazione Finanziaria, Assistenza e Tutela Familiare</title>
+  <meta name="description" content="Un percorso editoriale in tre manuali pratici di Edoardo Montanari: La stagione della longevità, Prima del Dopo di Noi e Genitori fragili. Tabelle, schemi e decisioni concrete per il quadro italiano 2026." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #F8F9FA;
+      --bg-surface: #FFFFFF;
+      --bg-tint: #F1F3F6;
+      --navy: #1B2A4A;
+      --navy-dark: #131E36;
+      --navy-soft: rgba(27, 42, 74, 0.08);
+      --gold: #C59B27;
+      --gold-dark: #A6811C;
+      --gold-soft: rgba(197, 155, 39, 0.14);
+      --sage: #2E5A44;
+      --sage-dark: #224433;
+      --slate: #4A607A;
+      --text-main: #1F2937;
+      --text-muted: #526071;
+      --border-light: #E2E6EC;
+      --shadow-sm: 0 2px 10px rgba(27, 42, 74, 0.05);
+      --shadow-md: 0 12px 30px rgba(27, 42, 74, 0.09);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --font-serif: 'Merriweather', Georgia, serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .section {
+      padding: 68px 0;
+    }
+
+    .section--white {
+      background-color: var(--bg-surface);
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-bottom: 12px;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-serif);
+      color: var(--navy);
+      margin-top: 0;
+      line-height: 1.25;
+    }
+
+    h2 {
+      font-size: clamp(1.6rem, 3vw, 2.15rem);
+      margin-bottom: 14px;
+    }
+
+    .section-lead {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      max-width: 680px;
+      margin: 0 0 36px;
+      text-align: justify;
+      hyphens: none;
+    }
+
+    .nowrap {
+      white-space: nowrap;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.98rem;
+      font-variant: small-caps;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease, color 0.2s ease;
+      text-align: center;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background-color: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--navy-dark);
+    }
+
+    .btn-gold {
+      background-color: var(--gold);
+      color: #131E36;
+    }
+
+    .btn-gold:hover {
+      background-color: var(--gold-dark);
+      color: #FFFFFF;
+    }
+
+    .btn-sage {
+      background-color: var(--sage);
+      color: #FFFFFF;
+    }
+
+    .btn-sage:hover {
+      background-color: var(--sage-dark);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      border-color: var(--navy);
+      color: var(--navy);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--navy-soft);
+    }
+
+    .btn-slate {
+      background-color: var(--slate);
+      color: #FFFFFF;
+    }
+
+    .btn-slate:hover {
+      background-color: #3B4E65;
+    }
+
+    /* 1. Header Minimal */
+    .site-header {
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--border-light);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 14px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .monogram {
+      width: 42px;
+      height: 42px;
+      flex-shrink: 0;
+      border-radius: 8px;
+      background-color: var(--navy);
+      color: var(--gold);
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.06em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(197, 155, 39, 0.45);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    .brand-sub {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      line-height: 1.3;
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      font-variant: small-caps;
+      letter-spacing: 0.04em;
+      color: var(--navy);
+    }
+
+    .nav-links a:hover {
+      color: var(--gold-dark);
+    }
+
+    .header-socials {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .icon-link {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border-light);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--navy);
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .icon-link:hover {
+      background-color: var(--navy);
+      border-color: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .icon-link svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    @media (min-width: 900px) {
+      .nav-links {
+        display: flex;
+      }
+    }
+
+    /* 2. Hero Section */
+    .hero {
+      padding: 56px 0 68px;
+      background: linear-gradient(180deg, #FFFFFF 0%, #F8F9FA 100%);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    @media (min-width: 920px) {
+      .hero-grid {
+        grid-template-columns: 1.12fr 0.88fr;
+        gap: 48px;
+      }
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 3.8vw, 2.75rem);
+      margin-bottom: 18px;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-subtitle {
+      font-size: 1.07rem;
+      color: var(--text-muted);
+      margin: 0 0 28px;
+      max-width: 600px;
+      text-align: justify;
+      hyphens: none;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-books {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      align-items: end;
+    }
+
+    .cover-tile {
+      position: relative;
+      aspect-ratio: 1 / 1.6;
+      border-radius: 10px;
+      overflow: hidden;
+      background-color: var(--navy);
+      box-shadow: var(--shadow-md);
+      border: 1px solid rgba(27, 42, 74, 0.14);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      transition: transform 0.28s ease, box-shadow 0.28s ease;
+      cursor: pointer;
+    }
+
+    .cover-tile:hover {
+      transform: scale(1.05);
+      box-shadow: 0 18px 38px rgba(27, 42, 74, 0.2);
+      z-index: 2;
+    }
+
+    .cover-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .cover-tile:hover img {
+      transform: scale(1.04);
+    }
+
+    .cover-tile--wip {
+      background: linear-gradient(160deg, #243656 0%, #1B2A4A 100%);
+      padding: 16px 12px;
+      justify-content: space-between;
+      color: #FFFFFF;
+      border: 1px solid rgba(197, 155, 39, 0.35);
+    }
+
+    .cover-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      right: 10px;
+      text-align: center;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .cover-badge--live {
+      background-color: var(--gold);
+      color: var(--navy-dark);
+      box-shadow: 0 2px 8px rgba(19, 30, 54, 0.28);
+    }
+
+    .cover-badge--wip {
+      position: static;
+      background-color: var(--slate);
+      color: #FFFFFF;
+      align-self: flex-start;
+    }
+
+    .cover-wip-title {
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.25;
+      color: #FFFFFF;
+      margin: 8px 0 6px;
+    }
+
+    .cover-wip-sub {
+      font-size: 0.72rem;
+      color: rgba(255, 255, 255, 0.78);
+      line-height: 1.35;
+    }
+
+    .cover-wip-author {
+      font-size: 0.68rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      padding-top: 8px;
+    }
+
+    /* 3. Il Problema e Il Metodo */
+    .method-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+    }
+
+    @media (min-width: 768px) {
+      .method-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .method-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-top: 3px solid var(--navy);
+      border-radius: var(--radius-md);
+      padding: 26px 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .method-num {
+      font-family: var(--font-serif);
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--gold-dark);
+      margin-bottom: 8px;
+    }
+
+    .method-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+    }
+
+    .method-card p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      text-align: justify;
+      hyphens: none;
+    }
+
+    /* 4. Vetrina dei Tre Libri */
+    .books-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 26px;
+    }
+
+    @media (min-width: 960px) {
+      .books-grid {
+        grid-template-columns: repeat(3, 1fr);
+        align-items: stretch;
+      }
+    }
+
+    .book-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .book-card--wip {
+      background-color: #FAFBFD;
+      border-color: #D2DAE4;
+    }
+
+    .book-media {
+      position: relative;
+      height: 235px;
+      background-color: var(--navy);
+      overflow: hidden;
+    }
+
+    .book-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.38s ease;
+    }
+
+    .book-card:hover .book-media img {
+      transform: scale(1.05);
+    }
+
+    .book-media--wip {
+      background: linear-gradient(145deg, #1B2A4A 0%, #344966 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 24px;
+      color: #FFFFFF;
+    }
+
+    .book-status {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      padding: 5px 10px;
+      border-radius: 4px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .book-status--available {
+      background-color: var(--gold);
+      color: var(--navy-dark);
+      box-shadow: 0 2px 8px rgba(19, 30, 54, 0.28);
+    }
+
+    .book-status--wip {
+      background-color: var(--slate);
+      color: #FFFFFF;
+    }
+
+    .book-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .book-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-bottom: 6px;
+    }
+
+    .book-card h3 {
+      font-size: 1.32rem;
+      margin-bottom: 12px;
+    }
+
+    .book-desc {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+      margin: 0 0 18px;
+      text-align: justify;
+      hyphens: none;
+    }
+
+    .book-list-label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .book-bullets {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      font-size: 0.89rem;
+      color: var(--text-main);
+    }
+
+    .book-bullets li {
+      position: relative;
+      padding-left: 18px;
+      text-align: justify;
+      hyphens: none;
+    }
+
+    .book-bullets li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--gold);
+    }
+
+    .book-actions {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .book-actions .btn {
+      display: block;
+      width: 100%;
+      font-size: 0.84rem;
+      font-variant: normal;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      line-height: 1.35;
+      padding: 12px 16px;
+    }
+
+    .book-note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin: 6px 0 0;
+      line-height: 1.45;
+      text-align: justify;
+      hyphens: none;
+    }
+
+    /* 5. Anteprima Interattiva del Metodo */
+    .tabs-wrapper {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+
+    .tab-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      background-color: var(--bg-tint);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .tab-btn {
+      flex: 1 1 30%;
+      min-width: 240px;
+      padding: 13px 14px;
+      background: transparent;
+      border: none;
+      border-bottom: 3px solid transparent;
+      border-right: 1px solid var(--border-light);
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      text-align: left;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      background-color: rgba(27, 42, 74, 0.04);
+      color: var(--navy);
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background-color: var(--bg-surface);
+      color: var(--navy);
+      border-bottom-color: var(--gold);
+    }
+
+    .tab-panel {
+      display: none;
+      padding: 26px;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    .panel-book-ref {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+      padding: 10px 14px;
+      background-color: var(--bg-page);
+      border-left: 3px solid var(--gold);
+      border-radius: 6px;
+      font-size: 0.9rem;
+      color: var(--navy);
+    }
+
+    .panel-book-ref a {
+      font-weight: 600;
+      font-size: 0.85rem;
+      color: var(--sage);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .table-scroll {
+      overflow-x: auto;
+    }
+
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 580px;
+      font-size: 0.93rem;
+    }
+
+    .compare-table th,
+    .compare-table td {
+      padding: 14px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border-light);
+      vertical-align: top;
+    }
+
+    .compare-table td {
+      text-align: justify;
+      hyphens: none;
+    }
+
+    .compare-table thead th {
+      background-color: var(--navy);
+      color: #FFFFFF;
+      font-weight: 600;
+      font-size: 0.88rem;
+      letter-spacing: 0.02em;
+    }
+
+    .compare-table thead th:last-child {
+      background-color: var(--sage);
+    }
+
+    .compare-table tbody th {
+      color: var(--navy);
+      font-weight: 600;
+      width: 24%;
+      background-color: #FAFBFD;
+    }
+
+    /* 6. Risorse e Canali */
+    .resources-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    @media (min-width: 840px) {
+      .resources-grid {
+        grid-template-columns: 1fr 1.15fr;
+      }
+    }
+
+    .resource-box {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 30px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .resource-box h3 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+
+    .resource-box p {
+      color: var(--text-muted);
+      margin: 0 0 22px;
+      font-size: 0.96rem;
+      text-align: justify;
+      hyphens: none;
+    }
+
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+    }
+
+    .social-card {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 14px;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-page);
+      transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .social-card:hover {
+      border-color: var(--navy);
+      background-color: #FFFFFF;
+      transform: translateY(-1px);
+    }
+
+    .social-card--disabled {
+      opacity: 0.65;
+      cursor: default;
+      border-style: dashed;
+    }
+
+    .social-card--disabled:hover {
+      transform: none;
+      border-color: var(--border-light);
+      background-color: var(--bg-page);
+    }
+
+    .social-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background-color: var(--navy);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .social-icon svg {
+      width: 17px;
+      height: 17px;
+      fill: currentColor;
+    }
+
+    .social-meta {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .social-name {
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    .social-note {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    /* 7. FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 860px;
+    }
+
+    .faq-item {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      padding: 18px 20px;
+      background: transparent;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      font-family: var(--font-serif);
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--navy);
+      cursor: pointer;
+    }
+
+    .faq-trigger:hover {
+      background-color: #FAFBFD;
+    }
+
+    .faq-plus {
+      font-family: var(--font-sans);
+      font-size: 1.25rem;
+      font-weight: 400;
+      color: var(--gold-dark);
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-trigger[aria-expanded="true"] .faq-plus {
+      transform: rotate(45deg);
+    }
+
+    .faq-content {
+      display: none;
+      padding: 0 20px 18px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      border-top: 1px solid var(--border-light);
+      padding-top: 14px;
+      text-align: justify;
+      hyphens: none;
+    }
+
+    .faq-item.open .faq-content {
+      display: block;
+    }
+
+    /* 8. Footer */
+    .site-footer {
+      background-color: var(--navy);
+      color: #E5E9F0;
+      padding: 48px 0 32px;
+      font-size: 0.9rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    @media (min-width: 720px) {
+      .footer-grid {
+        grid-template-columns: 1.2fr 1fr;
+      }
+    }
+
+    .footer-brand {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 8px;
+    }
+
+    .footer-link {
+      color: var(--gold);
+      font-weight: 500;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .footer-socials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 10px;
+    }
+
+    .footer-socials a {
+      color: #FFFFFF;
+      font-size: 0.88rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+      padding-bottom: 2px;
+    }
+
+    .footer-socials a:hover {
+      color: var(--gold);
+      border-bottom-color: var(--gold);
+    }
+
+    .footer-legal {
+      margin-top: 22px;
+      font-size: 0.8rem;
+      color: rgba(229, 233, 240, 0.72);
+      line-height: 1.5;
+    }
+
+    /* Modal Checklist */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background-color: rgba(19, 30, 54, 0.6);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 200;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      background-color: #FFFFFF;
+      border-radius: var(--radius-md);
+      max-width: 720px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 26px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .modal-close {
+      background: transparent;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--text-muted);
+    }
+
+    .cl-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border-light);
+      padding-bottom: 10px;
+    }
+
+    .cl-tab {
+      padding: 8px 12px;
+      border: 1px solid var(--border-light);
+      border-radius: 6px;
+      background: var(--bg-page);
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .cl-tab[aria-selected="true"] {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .cl-panel { display: none; }
+    .cl-panel.active { display: block; }
+
+    .cl-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .cl-progress {
+      width: 100%;
+      height: 6px;
+      background: var(--border-light);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+
+    .cl-bar {
+      height: 100%;
+      width: 0%;
+      background: var(--sage);
+      transition: width 0.25s ease;
+    }
+
+    .cl-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .cl-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px;
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.88rem;
+      line-height: 1.45;
+      text-align: justify;
+    }
+
+    .cl-item input {
+      margin-top: 3px;
+      accent-color: var(--sage);
+      flex-shrink: 0;
+    }
+
+    .cl-item.checked {
+      background: #F6FAF7;
+      border-color: #B8D4C2;
+      color: var(--sage-dark);
+    }
+
+    .cl-feedback {
+      font-size: 0.86rem;
+      padding: 10px 12px;
+      border-radius: 6px;
+      background: var(--bg-page);
+      border-left: 3px solid var(--gold);
+      color: var(--navy);
+      margin-bottom: 16px;
+      text-align: justify;
+    }
+    .sc-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border-light);
+      padding-bottom: 10px;
+    }
+
+    .sc-tab {
+      padding: 8px 12px;
+      border: 1px solid var(--border-light);
+      border-radius: 6px;
+      background: var(--bg-page);
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .sc-tab[aria-selected="true"] {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .sc-panel { display: none; }
+    .sc-panel.active { display: block; }
+
+    .sc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .sc-card {
+      background: var(--bg-page);
+      border: 1px solid var(--border-light);
+      border-top: 3px solid var(--navy);
+      border-radius: 8px;
+      padding: 12px;
+      font-size: 0.86rem;
+      line-height: 1.45;
+      text-align: justify;
+    }
+
+    .sc-card h4 {
+      margin: 0 0 6px;
+      font-size: 0.9rem;
+      color: var(--navy);
+      text-align: left;
+    }
+
+    .tool-sub {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin: 4px 0 12px;
+      text-align: justify;
+    }
+
+    /* Social Carousel */
+    .social-carousel-wrap {
+      margin-top: 28px;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .carousel-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .carousel-nav {
+      display: flex;
+      gap: 8px;
+    }
+
+    .carousel-arrow {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border-light);
+      background: var(--bg-page);
+      color: var(--navy);
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    .carousel-arrow:hover {
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .carousel-track {
+      display: flex;
+      gap: 16px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      padding-bottom: 8px;
+    }
+
+    .post-slide {
+      flex: 0 0 280px;
+      scroll-snap-align: start;
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--bg-page);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .post-slide img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .post-slide-body {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .post-platform {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold-dark);
+      margin-bottom: 4px;
+    }
+
+    .post-slide-body h4 {
+      font-family: var(--font-serif);
+      font-size: 0.96rem;
+      color: var(--navy);
+      margin: 0 0 6px;
+    }
+
+    .post-slide-body p {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin: 0 0 12px;
+      text-align: justify;
+    }
+
+    .post-slide-body a {
+      margin-top: auto;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--sage);
+      text-decoration: underline;
+    }
+
+    .print-only {
+      display: none;
+    }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 16mm;
+      }
+      body {
+        background: #FFFFFF !important;
+        color: #111827 !important;
+      }
+      .site-header,
+      main,
+      .site-footer,
+      #schemi-modal,
+      #privacy-modal {
+        display: none !important;
+      }
+      #checklist-modal {
+        position: static !important;
+        display: block !important;
+        background: transparent !important;
+        padding: 0 !important;
+      }
+      #checklist-modal .modal-dialog {
+        max-width: 100% !important;
+        max-height: none !important;
+        overflow: visible !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+        border-radius: 0 !important;
+      }
+      #checklist-modal .modal-header,
+      #checklist-modal .cl-tabs,
+      #checklist-modal .cl-progress,
+      #checklist-modal .cl-feedback,
+      #checklist-modal .btn,
+      #checklist-modal .cl-print-hide {
+        display: none !important;
+      }
+      #checklist-modal .cl-panel {
+        display: none !important;
+      }
+      #checklist-modal .cl-panel.active {
+        display: block !important;
+      }
+      #checklist-modal .print-only {
+        display: block !important;
+      }
+      .print-book-header {
+        border-bottom: 2px solid #1B2A4A;
+        padding-bottom: 10px;
+        margin-bottom: 16px;
+      }
+      .print-author {
+        font-size: 10pt;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: #A6811C;
+        font-weight: 700;
+        margin-bottom: 4px;
+      }
+      .print-book-title {
+        font-family: var(--font-serif);
+        font-size: 16pt;
+        color: #1B2A4A;
+        margin: 0 0 4px;
+      }
+      .print-book-sub {
+        font-size: 10pt;
+        font-style: italic;
+        color: #526071;
+        margin: 0;
+      }
+      .print-footer-note {
+        margin-top: 18px;
+        padding-top: 10px;
+        border-top: 1px solid #D2DAE4;
+        font-size: 9pt;
+        color: #526071;
+        line-height: 1.45;
+      }
+      .cl-item {
+        border: 1px solid #CBD5E1 !important;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. HEADER MINIMAL -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <div class="monogram" style="padding: 0; overflow: hidden;">
+          <img src="assets/logo edoardo.jpg" alt="Logo Edoardo Montanari" style="width: 100%; height: 100%; object-fit: cover;" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Edoardo Montanari</span>
+          <span class="brand-sub">Manuali operativi di pianificazione finanziaria, assistenza e tutela familiare</span>
+        </div>
+      </a>
+
+      <div class="header-right">
+        <nav class="nav-links" aria-label="Navigazione principale">
+          <a href="#libri">i tre libri</a>
+          <a href="#metodo">il metodo</a>
+          <a href="#anteprima">anteprima tabelle</a>
+          <a href="#canali">canali e contatti</a>
+        </nav>
+
+        <div class="header-socials">
+          <a class="icon-link" href="https://www.facebook.com/share/1AM3JhDWJr/" target="_blank" rel="noopener" data-track="header-facebook" aria-label="Facebook Edoardo Montanari">
+            <svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1V11H7.6v3h2.7v8h3.2z"/></svg>
+          </a>
+          <a class="icon-link" href="https://www.instagram.com/edoardo.montanari.wr?fqnt=Ynlyb2p1dTZwdWE2" target="_blank" rel="noopener" data-track="header-instagram" aria-label="Instagram Edoardo Montanari">
+            <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.4 5.6 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.6 18.4 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+          </a>
+          <a class="icon-link" href="https://pin.it/6S4Msd97H" target="_blank" rel="noopener" data-track="header-pinterest" aria-label="Pinterest Edoardo Montanari">
+            <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.65 19.31c-.05-.79-.1-2 .02-2.86.11-.78.72-4.97.72-4.97s-.18-.37-.18-.92c0-.86.5-1.5 1.12-1.5.53 0 .78.4.78.87 0 .53-.34 1.33-.51 2.06-.15.62.31 1.12.92 1.12 1.1 0 1.95-1.16 1.95-2.84 0-1.48-1.07-2.52-2.59-2.52-1.76 0-2.8 1.32-2.8 2.69 0 .53.2 1.1.46 1.41.05.06.06.12.04.18-.05.19-.15.62-.17.71-.03.11-.09.14-.21.08-.78-.36-1.26-1.5-1.26-2.42 0-1.97 1.43-3.78 4.13-3.78 2.17 0 3.85 1.55 3.85 3.61 0 2.16-1.36 3.89-3.25 3.89-.63 0-1.23-.33-1.44-.72l-.39 1.49c-.14.55-.52 1.23-.78 1.65A10 10 0 1 0 12 2z"/></svg>
+          </a>
+          <a class="icon-link" href="https://www.reddit.com/u/Edoardo_Montanari_wr/s/8DUe66rp9c" target="_blank" rel="noopener" data-track="header-reddit" aria-label="Reddit Edoardo Montanari">
+            <svg viewBox="0 0 24 24"><path d="M14.5 15.4c-.6.6-1.6.9-2.5.9s-1.9-.3-2.5-.9a.5.5 0 0 1 .7-.7c.4.4 1.1.6 1.8.6s1.4-.2 1.8-.6a.5.5 0 0 1 .7.7M9.7 13a1.1 1.1 0 1 1 0-2.2 1.1 1.1 0 0 1 0 2.2m4.6 0a1.1 1.1 0 1 1 0-2.2 1.1 1.1 0 0 1 0 2.2M22 12c0 5.5-4.5 10-10 10S2 17.5 2 12 6.5 2 12 2s10 4.5 10 10m-3.6-.5c0-.8-.7-1.5-1.5-1.5-.4 0-.8.2-1.1.4-1.1-.7-2.5-1.2-4.1-1.3l.7-3.3 2.3.5a1.1 1.1 0 1 0 .2-.9l-2.7-.6a.5.5 0 0 0-.6.4l-.8 3.7c-1.6.1-3.1.5-4.2 1.3-.3-.3-.6-.4-1-.4-.8 0-1.5.7-1.5 1.5 0 .6.4 1.1.9 1.3 0 .2-.1.4-.1.6 0 2.5 2.9 4.5 6.5 4.5s6.5-2 6.5-4.5c0-.2 0-.4-.1-.6.6-.2.9-.7.9-1.3z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 2. HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Pianificazione patrimoniale, assistenza familiare e passaggio generazionale</span>
+          <h1>Trasformare l'incertezza del futuro in <span class="nowrap">scelte ordinate</span>, oggi.</h1>
+          <p class="hero-subtitle">
+            Un percorso editoriale in tre manuali pratici per gestire i risparmi nella seconda metà della vita, organizzare l'assistenza ai genitori anziani e proteggere il patrimonio familiare prima che emergano le urgenze.<br />Senza gergo tecnico, con tabelle e schemi pronti all'uso.
+          </p>
+          <div class="hero-actions">
+            <a href="#libri" class="btn btn-primary">esplora i libri disponibili</a>
+            <a href="#anteprima" class="btn btn-outline">scopri il metodo e le tabelle</a>
+          </div>
+        </div>
+
+        <div class="hero-books" aria-label="I tre volumi della collana">
+          <a href="#libro-1" class="cover-tile" aria-label="Vai alla scheda di La stagione della longevità">
+            <span class="cover-badge cover-badge--live">Disponibile</span>
+            <img src="assets/stagione-longevita-studio.jpg" alt="Copertina La stagione della longevità di Edoardo Montanari" />
+          </a>
+          <a href="#libro-2" class="cover-tile" aria-label="Vai alla scheda di Prima del Dopo di Noi">
+            <span class="cover-badge cover-badge--live">Disponibile</span>
+            <img src="assets/prima-del-dopo-di-noi-collage.jpg" alt="Copertina Prima del Dopo di Noi di Edoardo Montanari" />
+          </a>
+          <a href="#libro-3" class="cover-tile cover-tile--wip" aria-label="Vai alla scheda di Genitori fragili">
+            <span class="cover-badge cover-badge--wip">In lavorazione</span>
+            <div>
+              <div class="cover-wip-title">Genitori fragili</div>
+              <div class="cover-wip-sub">Assistenza anziani, organizzazione, diritto e fisco</div>
+            </div>
+            <div class="cover-wip-author">Edoardo Montanari</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. IL PROBLEMA E IL METODO -->
+    <section id="metodo" class="section">
+      <div class="container">
+        <span class="eyebrow">Il metodo editoriale</span>
+        <h2>Perché questi manuali</h2>
+        <p class="section-lead">
+          Le scelte patrimoniali e familiari più delicate non si affrontano nell'urgenza.<br />Ogni volume è costruito per trasformare norme complesse in passi verificabili.
+        </p>
+
+        <div class="method-grid">
+          <article class="method-card">
+            <div class="method-num">1 / APPLICABILITÀ</div>
+            <h3>Zero teoria astratta</h3>
+            <p>
+              Ogni capitolo traduce norme italiane (incluso il quadro previdenziale, assistenziale e fiscale 2026), strumenti bancari e istituti giuridici in decisioni concrete.
+            </p>
+          </article>
+
+          <article class="method-card">
+            <div class="method-num">2 / STRUMENTI OPERATIVI</div>
+            <h3>Tabelle e matrici decisionali</h3>
+            <p>
+              Non solo testo da leggere, ma schemi comparativi, checklist di controllo e simulazioni pratiche per evitare gli errori più costosi.
+            </p>
+          </article>
+
+          <article class="method-card">
+            <div class="method-num">3 / CONSAPEVOLEZZA</div>
+            <h3>Linguaggio accessibile</h3>
+            <p>
+              Pensato per chi non è un addetto ai lavori ma vuole dialogare con consapevolezza con banca, consulente, commercialista, CAF o notaio.
+            </p>
+          </article>
+
+          <article class="method-card">
+            <div class="method-num">4 / PREVENZIONE</div>
+            <h3>Agire prima dell'urgenza</h3>
+            <p>
+              Pianificare deleghe, liquidità e tutele mentre si è presenti e lucidi evita scelte affrettate sotto pressione o blocchi operativi nei momenti più delicati.
+            </p>
+          </article>
+
+          <article class="method-card">
+            <div class="method-num">5 / CASI REALI</div>
+            <h3>Esempi familiari concreti</h3>
+            <p>
+              Ogni tema parte da situazioni quotidiane reali — pensionamento, gestione della casa, figli o genitori fragili — con conti chiari e numeri verificabili.
+            </p>
+          </article>
+
+          <article class="method-card">
+            <div class="method-num">6 / ORIENTAMENTO</div>
+            <h3>Norme nazionali e verifiche locali</h3>
+            <p>
+              Ancorato alle regole italiane vigenti, con indicazioni pratiche su cosa controllare di persona presso ASL, Comune, patronato o CAF della propria città.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. VETRINA DEI TRE LIBRI -->
+    <section id="libri" class="section section--white">
+      <div class="container">
+        <span class="eyebrow">La collana completa</span>
+        <h2>Il percorso in tre manuali operativi</h2>
+        <p class="section-lead">
+          Due volumi sono già disponibili su Amazon in formato cartaceo e digitale.<br />Il terzo è in fase di completamento per chiudere il cerchio della tutela familiare.
+        </p>
+
+        <div class="books-grid">
+          <!-- Libro 1 -->
+          <article class="book-card" id="libro-1">
+            <div class="book-media">
+              <span class="book-status book-status--available">Disponibile</span>
+              <img src="assets/stagione-longevita-studio.jpg" alt="La stagione della longevità — Edoardo Montanari" />
+            </div>
+            <div class="book-body">
+              <span class="book-tag">Previdenza, risparmio e decumulo <span class="nowrap">(Quadro 2026)</span></span>
+              <h3>La stagione della longevità</h3>
+              <p class="book-desc">
+                Gestire il patrimonio dopo i 50 anni richiede regole opposte rispetto alla fase di accumulo.<br />Un manuale operativo per costruire un decumulo sostenibile, difendere il potere d'acquisto dall'inflazione, valutare la portabilità del contributo datoriale nei fondi pensione e pianificare le spese sanitarie senza immobilizzare tutta la liquidità.
+              </p>
+              <div class="book-list-label">Cosa trovi all'interno</div>
+              <ul class="book-bullets">
+                <li>come strutturare il <strong>"cuscinetto di liquidità"</strong> contro il rischio sequenza nei primi anni di pensione.</li>
+                <li>criteri pratici per confrontare <strong>fondi pensione</strong>, <strong>rendite</strong> e gestione diretta del capitale.</li>
+                <li><strong>tabelle di allocazione</strong> per orizzonte temporale e tolleranza al rischio.</li>
+                <li><strong>checklist dei controlli</strong> previdenziali e fiscali da fare prima di lasciare il lavoro.</li>
+              </ul>
+              <div class="book-actions">
+                <a href="https://www.amazon.it/dp/B0HS8WFKHP" target="_blank" rel="noopener" data-track="book1-paperback" class="btn btn-gold">
+                  acquista il cartaceo<br />su amazon
+                </a>
+                <a href="https://www.amazon.it/dp/B0GY9LT5ZP" target="_blank" rel="noopener" data-track="book1-kindle" class="btn btn-outline">
+                  leggi su Kindle
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Libro 2 -->
+          <article class="book-card" id="libro-2">
+            <div class="book-media">
+              <span class="book-status book-status--available">Disponibile</span>
+              <img src="assets/prima-del-dopo-di-noi-collage.jpg" alt="Prima del Dopo di Noi — Edoardo Montanari" />
+            </div>
+            <div class="book-body">
+              <span class="book-tag">Governance familiare, tutela e successione</span>
+              <h3>Prima del Dopo di Noi</h3>
+              <p class="book-desc">
+                Aspettare l'emergenza per occuparsi di deleghe, tutela dei figli fragili o passaggio generazionale significa lasciare le decisioni ai tribunali o ai conflitti tra eredi.<br />Una guida lucida per organizzare oggi gli strumenti giuridici e finanziari che proteggono gli affetti quando non potremo più farlo direttamente.
+              </p>
+              <div class="book-list-label">Cosa trovi all'interno</div>
+              <ul class="book-bullets">
+                <li>i <strong>limiti reali</strong> dei conti cointestati e delle deleghe bancarie in caso di perdita di autonomia.</li>
+                <li>confronto pratico tra <strong>testamento</strong>, <strong>vincolo di destinazione</strong> <span class="nowrap">(art. 2645-ter)</span>, <strong>trust</strong>, polizze e amministrazione di sostegno.</li>
+                <li>come preparare il <strong>"dossier familiare d'emergenza"</strong> con conti, utenze e disposizioni.</li>
+                <li>strategie per <strong>prevenire liti ereditarie</strong> e garantire continuità economica ai soggetti vulnerabili.</li>
+              </ul>
+              <div class="book-actions">
+                <a href="https://www.amazon.it/dp/B0HSQLSV5V" target="_blank" rel="noopener" data-track="book2-main" class="btn btn-sage">
+                  acquista il cartaceo<br />su amazon
+                </a>
+                <a href="https://www.amazon.com/author/edoardo-montanari" target="_blank" rel="noopener" data-track="book2-author" class="btn btn-outline">
+                  leggi su Kindle
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Libro 3 -->
+          <article class="book-card book-card--wip" id="libro-3">
+            <div class="book-media book-media--wip">
+              <span class="book-status book-status--wip">In lavorazione • Prossima uscita</span>
+              <div class="cover-wip-title" style="font-size: 1.55rem; margin-top: 18px;">Genitori fragili</div>
+              <div class="cover-wip-sub" style="font-size: 0.85rem; max-width: 240px;">
+                Organizzazione pratica, tutela giuridica e agevolazioni fiscali per la terza e quarta età
+              </div>
+            </div>
+            <div class="book-body">
+              <span class="book-tag">Assistenza anziani, organizzazione, diritto e fisco</span>
+              <h3>Genitori fragili</h3>
+              <p class="book-desc">
+                Quando un genitore inizia a perdere autonomia, i figli si trovano spesso a gestire insieme emergenze mediche, burocrazia, badanti, spese impreviste e tensioni tra fratelli.<br />Una guida pratica per affrontare la terza e quarta età dei genitori con ordine organizzativo, chiarezza giuridica e piena padronanza delle agevolazioni fiscali.
+              </p>
+              <div class="book-list-label">I pilastri del manuale</div>
+              <ul class="book-bullets">
+                <li>organizzazione pratica dell'<strong>assistenza domiciliare</strong>, rapporti di lavoro domestico e gestione dei costi ricorrenti.</li>
+                <li><strong>strumenti giuridici</strong> di protezione e rappresentanza (procure, deleghe, amministrazione di sostegno) senza bloccare la vita quotidiana.</li>
+                <li>mappa completa delle <strong>agevolazioni fiscali</strong>, detrazioni, indennità di accompagnamento e tutele previste dalla normativa.</li>
+                <li>come coordinare la famiglia e <strong>dividere compiti e spese</strong> in modo trasparente, evitando l'esaurimento del caregiver.</li>
+              </ul>
+              <div class="book-actions">
+                <a href="https://www.amazon.com/author/edoardo-montanari" target="_blank" rel="noopener" data-track="book3-follow" class="btn btn-slate">
+                  segui la pagina autore<br />su amazon per l'uscita
+                </a>
+                <p class="book-note">
+                  Il manuale è attualmente in fase di stesura e revisione.<br />Seguendo la Pagina Autore Amazon riceverai notifica appena sarà disponibile.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ANTEPRIMA INTERATTIVA DEL METODO -->
+    <section id="anteprima" class="section">
+      <div class="container">
+        <span class="eyebrow">Anteprima operativa</span>
+        <h2>Un assaggio del metodo: come cambiano le decisioni</h2>
+        <p class="section-lead">
+          Seleziona uno dei tre ambiti della trilogia per vedere come le tabelle dei manuali mettono a confronto scelte istintive e pianificazione strutturata.
+        </p>
+
+        <div class="tabs-wrapper">
+          <div class="tab-buttons" role="tablist" aria-label="Ambiti dei manuali">
+            <button class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-1" id="tab-1">
+              1. Risparmio e Pensione <span class="nowrap">(35 vs 62 anni)</span>
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-2" id="tab-2">
+              2. Tutela Patrimoniale <span class="nowrap">(Conto cointestato vs Piano)</span>
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-3" id="tab-3">
+              3. Assistenza Genitori <span class="nowrap">(Emergenza vs Organizzazione)</span>
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-4" id="tab-4">
+              4. Casa e Liquidità <span class="nowrap">(Immobile fermo vs Equity Release)</span>
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-5" id="tab-5">
+              5. Welfare e Progetto di Vita <span class="nowrap">(Solo famiglia vs L. 112)</span>
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-6" id="tab-6">
+              6. Caregiver e Sanità <span class="nowrap">(Fai-da-te vs Tutele e Fisco)</span>
+            </button>
+          </div>
+
+          <div class="tab-panel active" role="tabpanel" id="panel-1" aria-labelledby="tab-1">
+            <div class="panel-book-ref">
+              <span>Dal manuale: <strong>La stagione della longevità</strong> <span class="nowrap">(Disponibile)</span></span>
+              <a href="#libro-1">Vai alla scheda del libro &rarr;</a>
+            </div>
+            <div class="table-scroll">
+              <table class="compare-table">
+                <thead>
+                  <tr>
+                    <th>Criterio decisionale</th>
+                    <th>Fase di accumulo <span class="nowrap">(35 anni)</span></th>
+                    <th>Fase di longevità e decumulo <span class="nowrap">(62 anni)</span></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th>Obiettivo</th>
+                    <td>Massimizzare la crescita del capitale su un orizzonte di 25–30 anni, sfruttando i nuovi flussi da lavoro, la deducibilità fiscale dei versamenti e il contributo datoriale nel fondo pensione.</td>
+                    <td>Trasformare il patrimonio accumulato in un'integrazione stabile alla pensione pubblica, difendendo il potere d'acquisto reale dall'inflazione senza intaccare troppo presto il capitale.</td>
+                  </tr>
+                  <tr>
+                    <th>Rischio principale</th>
+                    <td>Sotto-investire per eccesso di prudenza, lasciando la liquidità ferma a perdere valore reale e rinunciando all'effetto del rendimento composto.</td>
+                    <td>Subire il rischio sequenza (un calo dei mercati nei primi 3–5 anni di ritiro mentre si effettuano prelievi fissi) insieme all'aumento imprevisto delle spese sanitarie.</td>
+                  </tr>
+                  <tr>
+                    <th>Ruolo della liquidità</th>
+                    <td>Fondo di emergenza essenziale pari a 3–6 mesi di spese correnti, così da non interrompere i versamenti periodici nei momenti di volatilità.</td>
+                    <td>Cuscinetto dedicato di 18–36 mesi di spese scoperte, per finanziare le uscite correnti senza dover vendere titoli o fondi in perdita durante i ribassi.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2">
+            <div class="panel-book-ref">
+              <span>Dal manuale: <strong>Prima del Dopo di Noi</strong> <span class="nowrap">(Disponibile)</span></span>
+              <a href="#libro-2">Vai alla scheda del libro &rarr;</a>
+            </div>
+            <div class="table-scroll">
+              <table class="compare-table">
+                <thead>
+                  <tr>
+                    <th>Aspetto pratico</th>
+                    <th>Solo conto cointestato / delega</th>
+                    <th>Pianificazione preventiva strutturata</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th>In caso di ricovero o incapacità</th>
+                    <td>La delega bancaria decade automaticamente con la perdita di capacità; un conto cointestato a firma congiunta può bloccarsi proprio nel momento del bisogno.</td>
+                    <td>Strumenti predisposti per tempo (procura, vincolo ex art. 2645-ter, trust o polizze dedicate) con regole operative chiare su chi può agire e con quali limiti.</td>
+                  </tr>
+                  <tr>
+                    <th>Tempi di sblocco</th>
+                    <td>Attesa dei tempi del Giudice Tutelare per la nomina dell'Amministratore di Sostegno oppure, in caso di decesso, blocco dei rapporti fino alla dichiarazione di successione.</td>
+                    <td>Continuità immediata per pagare rette, assistenza domiciliare, cure mediche e utenze familiari senza esporre i familiari ad anticipi personali forzati.</td>
+                  </tr>
+                  <tr>
+                    <th>Protezione degli eredi</th>
+                    <td>Elevato rischio di contestazioni tra coeredi su prelievi pregressi, donazioni indirette non tracciate o presunzione di appartenenza al 50% dei saldi.</td>
+                    <td>Dossier Familiare d'Emergenza condiviso, tracciabilità documentale dei flussi e disposizioni testamentarie coerenti con le quote di legittima.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3">
+            <div class="panel-book-ref">
+              <span>Anticipazione da: <strong>Genitori fragili</strong> <span class="nowrap">(In lavorazione)</span></span>
+              <a href="#libro-3">Vai alla scheda del libro &rarr;</a>
+            </div>
+            <div class="table-scroll">
+              <table class="compare-table">
+                <thead>
+                  <tr>
+                    <th>Area di gestione</th>
+                    <th>Gestione in emergenza</th>
+                    <th>Piano familiare organizzato</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th>Spese e deleghe</th>
+                    <td>Anticipi personali disordinati, pagamenti non tracciati, ricevute sparse e accessi bancari improvvisati quando emerge l'urgenza medica.</td>
+                    <td>Conto dedicato all'assistenza, budget mensile ricorrente, deleghe formalizzate e gestione regolare del contratto CCNL per il lavoro domestico.</td>
+                  </tr>
+                  <tr>
+                    <th>Agevolazioni fiscali</th>
+                    <td>Perdita di detrazioni (19% su spese sanitarie e assistenza) e della deduzione dei contributi INPS per badanti (fino a 1.549,37 €/anno) per mancanza di tracciabilità.</td>
+                    <td>Mappa preventiva di Legge 104, indennità di accompagnamento, pagamenti tracciati per il fisco e accesso ordinato ai sostegni territoriali.</td>
+                  </tr>
+                  <tr>
+                    <th>Equilibrio tra familiari</th>
+                    <td>Sovraccarico fisico ed emotivo di un solo figlio (caregiver principale) con decisioni prese sotto stress e attriti economici tra fratelli.</td>
+                    <td>Ripartizione trasparente di turni, responsabilità e quote di spesa tra familiari, accompagnata da una rendicontazione mensile chiara e verificabile.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-4" aria-labelledby="tab-4">
+            <div class="panel-book-ref">
+              <span>Dal manuale: <strong>La stagione della longevità</strong> <span class="nowrap">(Disponibile)</span></span>
+              <a href="#libro-1">Vai alla scheda del libro &rarr;</a>
+            </div>
+            <div class="table-scroll">
+              <table class="compare-table">
+                <thead>
+                  <tr>
+                    <th>Aspetto patrimoniale</th>
+                    <th>Immobile fermo ("house rich, cash poor")</th>
+                    <th>Gestione attiva e equity release</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th>Patrimonio e liquidità</th>
+                    <td>Tutta la ricchezza è immobilizzata nei mattoni mentre la pensione fatica a coprire spese correnti, imprevisti e assistenza.</td>
+                    <td>Valutazione lucida tra ridimensionamento abitativo, nuda proprietà o rendita vitalizia immobiliare per liberare risorse spendibili.</td>
+                  </tr>
+                  <tr>
+                    <th>Costi fissi e fisco</th>
+                    <td>Spese di riscaldamento, manutenzione straordinaria e imposte che continuano a erodere la liquidità sul conto corrente.</td>
+                    <td>Analisi di imposte ipocatastali, impatto sull'ISEE e confronto tra mantenimento dell'immobile o sua trasformazione in rendita.</td>
+                  </tr>
+                  <tr>
+                    <th>Passaggio generazionale</th>
+                    <td>Donazioni informali o immobili lasciati in comproprietà indivisa che generano attriti e costi di gestione tra gli eredi.</td>
+                    <td>Scelta consapevole tra vendita programmata, usufrutto o donazione ordinata secondo le regole vigenti.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-5" aria-labelledby="tab-5">
+            <div class="panel-book-ref">
+              <span>Dal manuale: <strong>Prima del Dopo di Noi</strong> <span class="nowrap">(Disponibile)</span></span>
+              <a href="#libro-2">Vai alla scheda del libro &rarr;</a>
+            </div>
+            <div class="table-scroll">
+              <table class="compare-table">
+                <thead>
+                  <tr>
+                    <th>Dimensione di tutela</th>
+                    <th>Solo risparmi e gestione familiare</th>
+                    <th>Rete pubblica, L. 112/2016 e Progetto di Vita</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th>Entrate certe</th>
+                    <td>Affidamento esclusivo al patrimonio dei genitori, esposto a 30–50 anni di inflazione e costi sanitari crescenti.</td>
+                    <td>Integrazione di indennità di accompagnamento, pensione di inabilità e reversibilità al 70% al figlio inabile (controllando le soglie di reddito).</td>
+                  </tr>
+                  <tr>
+                    <th>Abitazione futura</th>
+                    <td>Soluzione rinviata fino all'emergenza, con rischio di inserimento affrettato in strutture non adatte.</td>
+                    <td>Valutazione anticipata di co-housing, gruppi appartamento e autonomia abitativa inserita nel Budget di Progetto.</td>
+                  </tr>
+                  <tr>
+                    <th>ISEE e agevolazioni</th>
+                    <td>Utilizzo di un ISEE ordinario familiare che spesso penalizza l'accesso ai servizi pubblici e alle rette agevolate.</td>
+                    <td>Applicazione dell'ISEE socio-sanitario per maggiorenni e delle esenzioni fiscali previste dalla Legge 112/2016.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-6" aria-labelledby="tab-6">
+            <div class="panel-book-ref">
+              <span>Anticipazione da: <strong>Genitori fragili</strong> <span class="nowrap">(In lavorazione)</span></span>
+              <a href="#libro-3">Vai alla scheda del libro &rarr;</a>
+            </div>
+            <div class="table-scroll">
+              <table class="compare-table">
+                <thead>
+                  <tr>
+                    <th>Situazione concreta</th>
+                    <th>Reazione improvvisata ("fai-da-te")</th>
+                    <th>Attivazione ordinata delle tutele</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th>Lavoro del figlio caregiver</th>
+                    <td>Consumo disordinato di ferie, aspettative non retribuite o rischio di dimissioni sotto la pressione delle urgenze.</td>
+                    <td>Utilizzo mirato di 3 giorni mensili ex L. 104, congedo straordinario retribuito, priorità nello smart working e verifica per APE Sociale.</td>
+                  </tr>
+                  <tr>
+                    <th>Ticket e visite mediche</th>
+                    <td>Pagamento integrale di visite ed esami per mancata registrazione delle esenzioni o perdita delle ricette specialistiche.</td>
+                    <td>Controllo su FSE / Tessera Sanitaria dei codici E01–E04, patologie croniche o invalidità, più richiesta di visite domiciliari gratuite per non trasferibili.</td>
+                  </tr>
+                  <tr>
+                    <th>Dimissioni ospedaliere</th>
+                    <td>Rientro a casa il venerdì pomeriggio senza terapia chiara, senza ausili né contatti con i servizi territoriali.</td>
+                    <td>Borsa del Pronto Soccorso pronta, attivazione del Punto Unico di Accesso (PUA), valutazione multidimensionale / PAI e ADI sanitaria.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. STRUMENTI COMPLETI NEI MANUALI + ESEMPI -->
+    <section id="strumenti" class="section section--white">
+      <div class="container">
+        <span class="eyebrow">Cosa contiene ogni volume</span>
+        <h2>Gli strumenti completi pronti all'uso nei manuali</h2>
+        <p class="section-lead">
+          Oltre alle spiegazioni normative e ai casi familiari, ciascun libro mette a disposizione un corredo completo di schede, fogli di calcolo e tracce operative.<br />Sotto ogni volume puoi aprire gratuitamente uno schema di sintesi e una checklist di esempio a scopo dimostrativo.
+        </p>
+
+        <div class="method-grid">
+          <article class="method-card" style="display: flex; flex-direction: column;">
+            <div class="method-num">1 / LA STAGIONE DELLA LONGEVITÀ</div>
+            <h3>Decumulo, casa e fisco</h3>
+            <ul class="book-bullets" style="margin-bottom: 20px;">
+              <li><strong>checklist di autodiagnosi</strong> in chiusura di ogni capitolo.</li>
+              <li>architettura dei <strong>«tre secchi»</strong> per gestire i prelievi senza subire il rischio sequenza.</li>
+              <li>confronto operativo tra <strong>fondi pensione</strong>, <strong>RITA</strong> e rendita.</li>
+              <li>bussola fiscale su <strong>scudo dei 50.000 euro</strong>, ISEE ed <em>equity release</em> immobiliare.</li>
+            </ul>
+            <div style="margin-top: auto; display: flex; flex-direction: column; gap: 8px; padding-top: 10px; border-top: 1px solid var(--border-light);">
+              <button type="button" class="btn btn-primary open-schema-btn" data-tab="msc-1" data-track="str-schema-1" style="padding: 11px 14px; font-size: 0.95rem;">esempio schema: i tre secchi</button>
+              <button type="button" class="btn btn-outline open-cl-btn" data-tab="mcl-1" data-track="str-cl-1" style="padding: 11px 14px; font-size: 0.95rem;">esempio checklist: longevità</button>
+              <a href="https://www.amazon.it/dp/B0GY9LT5ZP" target="_blank" rel="noopener" data-track="str-kindle-1" class="btn btn-gold" style="padding: 12px 14px; font-size: 1.05rem;">indice su kindle</a>
+            </div>
+          </article>
+
+          <article class="method-card" style="border-top-color: var(--sage); display: flex; flex-direction: column;">
+            <div class="method-num">2 / PRIMA DEL DOPO DI NOI</div>
+            <h3>Tutela, tribunale e successione</h3>
+            <ul class="book-bullets" style="margin-bottom: 20px;">
+              <li><strong>foglio di calcolo</strong> del fabbisogno longevo <span class="nowrap">(30–50 anni)</span> e mappa delle entrate pubbliche.</li>
+              <li><strong>traccia di istanza</strong> al Giudice Tutelare e check-list UVM.</li>
+              <li><strong>matrice decisionale e fiscale</strong> dei veicoli (vincolo, affidamento fiduciario, trust).</li>
+              <li><strong>clausole tipo</strong>, scheda abitativa e guida alla <em>Letter of Wishes</em>.</li>
+            </ul>
+            <div style="margin-top: auto; display: flex; flex-direction: column; gap: 8px; padding-top: 10px; border-top: 1px solid var(--border-light);">
+              <button type="button" class="btn btn-primary open-schema-btn" data-tab="msc-2" data-track="str-schema-2" style="padding: 11px 14px; font-size: 0.95rem;">esempio schema: matrice tutela</button>
+              <button type="button" class="btn btn-outline open-cl-btn" data-tab="mcl-2" data-track="str-cl-2" style="padding: 11px 14px; font-size: 0.95rem;">esempio checklist: dopo di noi</button>
+              <a href="https://www.amazon.it/dp/B0HSQLSV5V" target="_blank" rel="noopener" data-track="str-kindle-2" class="btn btn-sage" style="padding: 12px 14px; font-size: 1.05rem;">indice su kindle</a>
+            </div>
+          </article>
+
+          <article class="method-card" style="border-top-color: var(--slate); display: flex; flex-direction: column;">
+            <div class="method-num">3 / GENITORI FRAGILI (IN USCITA)</div>
+            <h3>Sanità, badanti e agevolazioni</h3>
+            <ul class="book-bullets" style="margin-bottom: 20px;">
+              <li><strong>scheda terapia &amp; borsa del pronto soccorso</strong> pronta da stampare.</li>
+              <li><strong>foglio parametri vitali</strong> e agenda delle scadenze sanitarie.</li>
+              <li>tabella di calcolo del <strong>fabbisogno mensile netto</strong> e costi badante.</li>
+              <li><strong>mappa esenzioni ticket</strong> <span class="nowrap">(E01–E04)</span> e box di verifica per ASL, Comune e CAF.</li>
+            </ul>
+            <div style="margin-top: auto; display: flex; flex-direction: column; gap: 8px; padding-top: 10px; border-top: 1px solid var(--border-light);">
+              <button type="button" class="btn btn-primary open-schema-btn" data-tab="msc-3" data-track="str-schema-3" style="padding: 11px 14px; font-size: 0.95rem;">esempio schema: prime 48 ore</button>
+              <button type="button" class="btn btn-outline open-cl-btn" data-tab="mcl-3" data-track="str-cl-3" style="padding: 11px 14px; font-size: 0.95rem;">esempio checklist: genitori fragili</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SEZIONE SOCIAL UNICA: CANALI UFFICIALI E ULTIME PUBBLICAZIONI -->
+    <section id="canali" class="section">
+      <div class="container">
+        <span class="eyebrow">Ecosistema editoriale</span>
+        <h2>I canali ufficiali di Edoardo Montanari</h2>
+        <p class="section-lead">
+          Aggiornamenti normativi, schede riassuntive, infografiche e confronti pratici sui temi dei tre manuali.
+        </p>
+
+        <div class="resource-box" style="margin-bottom: 24px;">
+          <div class="social-grid">
+              <a class="social-card" href="https://www.facebook.com/share/1AM3JhDWJr/" target="_blank" rel="noopener" data-track="social-facebook">
+                <div class="social-icon">
+                  <svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1V11H7.6v3h2.7v8h3.2z"/></svg>
+                </div>
+                <div class="social-meta">
+                  <span class="social-name">Facebook</span>
+                  <span class="social-note">Approfondimenti e post</span>
+                </div>
+              </a>
+
+              <a class="social-card" href="https://www.instagram.com/edoardo.montanari.wr?fqnt=Ynlyb2p1dTZwdWE2" target="_blank" rel="noopener" data-track="social-instagram">
+                <div class="social-icon">
+                  <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.4 5.6 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.6 18.4 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+                </div>
+                <div class="social-meta">
+                  <span class="social-name">Instagram</span>
+                  <span class="social-note">Schede rapide e caroselli</span>
+                </div>
+              </a>
+
+              <a class="social-card" href="https://pin.it/6S4Msd97H" target="_blank" rel="noopener" data-track="social-pinterest">
+                <div class="social-icon">
+                  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.65 19.31c-.05-.79-.1-2 .02-2.86.11-.78.72-4.97.72-4.97s-.18-.37-.18-.92c0-.86.5-1.5 1.12-1.5.53 0 .78.4.78.87 0 .53-.34 1.33-.51 2.06-.15.62.31 1.12.92 1.12 1.1 0 1.95-1.16 1.95-2.84 0-1.48-1.07-2.52-2.59-2.52-1.76 0-2.8 1.32-2.8 2.69 0 .53.2 1.1.46 1.41.05.06.06.12.04.18-.05.19-.15.62-.17.71-.03.11-.09.14-.21.08-.78-.36-1.26-1.5-1.26-2.42 0-1.97 1.43-3.78 4.13-3.78 2.17 0 3.85 1.55 3.85 3.61 0 2.16-1.36 3.89-3.25 3.89-.63 0-1.23-.33-1.44-.72l-.39 1.49c-.14.55-.52 1.23-.78 1.65A10 10 0 1 0 12 2z"/></svg>
+                </div>
+                <div class="social-meta">
+                  <span class="social-name">Pinterest</span>
+                  <span class="social-note">Infografiche e schede</span>
+                </div>
+              </a>
+
+              <a class="social-card" href="https://www.reddit.com/u/Edoardo_Montanari_wr/s/8DUe66rp9c" target="_blank" rel="noopener" data-track="social-reddit">
+                <div class="social-icon">
+                  <svg viewBox="0 0 24 24"><path d="M14.5 15.4c-.6.6-1.6.9-2.5.9s-1.9-.3-2.5-.9a.5.5 0 0 1 .7-.7c.4.4 1.1.6 1.8.6s1.4-.2 1.8-.6a.5.5 0 0 1 .7.7M9.7 13a1.1 1.1 0 1 1 0-2.2 1.1 1.1 0 0 1 0 2.2m4.6 0a1.1 1.1 0 1 1 0-2.2 1.1 1.1 0 0 1 0 2.2M22 12c0 5.5-4.5 10-10 10S2 17.5 2 12 6.5 2 12 2s10 4.5 10 10m-3.6-.5c0-.8-.7-1.5-1.5-1.5-.4 0-.8.2-1.1.4-1.1-.7-2.5-1.2-4.1-1.3l.7-3.3 2.3.5a1.1 1.1 0 1 0 .2-.9l-2.7-.6a.5.5 0 0 0-.6.4l-.8 3.7c-1.6.1-3.1.5-4.2 1.3-.3-.3-.6-.4-1-.4-.8 0-1.5.7-1.5 1.5 0 .6.4 1.1.9 1.3 0 .2-.1.4-.1.6 0 2.5 2.9 4.5 6.5 4.5s6.5-2 6.5-4.5c0-.2 0-.4-.1-.6.6-.2.9-.7.9-1.3z"/></svg>
+                </div>
+                <div class="social-meta">
+                  <span class="social-name">Reddit</span>
+                  <span class="social-note">Discussioni e Q&amp;A</span>
+                </div>
+              </a>
+
+              <!-- SLOT SUBSTACK: per attivarlo, rimuovi la classe social-card--disabled, sostituisci div con <a> e inserisci href="https://tuonome.substack.com" -->
+              <div class="social-card social-card--disabled" aria-disabled="true" data-track="social-substack-pending">
+                <div class="social-icon" style="background-color: var(--slate);">
+                  <svg viewBox="0 0 24 24"><path d="M22.5 6H1.5V3.5h21V6zm0 4.5H1.5V8h21v2.5zM1.5 13v8l10.5-5.6L22.5 21v-8h-21z"/></svg>
+                </div>
+                <div class="social-meta">
+                  <span class="social-name">Newsletter Substack</span>
+                  <span class="social-note">In arrivo</span>
+                </div>
+              </div>
+            </div>
+        </div>
+
+        <!-- Carosello ultime pubblicazioni social (aggiornabile manualmente con i singoli post) -->
+        <div class="social-carousel-wrap">
+          <div class="carousel-head">
+            <div>
+              <h3 style="margin: 0 0 4px; font-size: 1.2rem;">Ultime pubblicazioni dai canali</h3>
+              <p style="margin: 0; font-size: 0.88rem; color: var(--text-muted);">
+                Scorri gli approfondimenti recenti pubblicati su Facebook, Instagram, Pinterest e Reddit.
+              </p>
+            </div>
+            <div class="carousel-nav">
+              <button type="button" class="carousel-arrow" id="carousel-prev" aria-label="Scorri a sinistra">&larr;</button>
+              <button type="button" class="carousel-arrow" id="carousel-next" aria-label="Scorri a destra">&rarr;</button>
+            </div>
+          </div>
+
+          <div class="carousel-track" id="social-carousel-track">
+            <article class="post-slide">
+              <img src="assets/stagione-longevita-carovita.jpg" alt="Post Facebook sul carovita e la longevità" />
+              <div class="post-slide-body">
+                <span class="post-platform">Facebook</span>
+                <h4>Trent'anni in più e il peso del carovita</h4>
+                <p>Perché tenere troppa liquidità ferma sul conto corrente erode il potere d'acquisto e come costruire il cuscinetto di sicurezza.</p>
+                <a href="https://www.facebook.com/share/1AM3JhDWJr/" target="_blank" rel="noopener" data-track="carousel-fb">Leggi su Facebook &rarr;</a>
+              </div>
+            </article>
+
+            <article class="post-slide">
+              <img src="assets/stagione-longevita-promo.jpg" alt="Carosello Instagram su pianificazione longevità" />
+              <div class="post-slide-body">
+                <span class="post-platform">Instagram</span>
+                <h4>Pianificare la longevità senza ansia</h4>
+                <p>Tre mosse pratiche per proteggere i risparmi dall'inflazione, gestire la casa e coordinare previdenza e fisco.</p>
+                <a href="https://www.instagram.com/edoardo.montanari.wr?fqnt=Ynlyb2p1dTZwdWE2" target="_blank" rel="noopener" data-track="carousel-ig">Vedi su Instagram &rarr;</a>
+              </div>
+            </article>
+
+            <article class="post-slide">
+              <img src="assets/prima-del-dopo-di-noi-promo.jpg" alt="Scheda Pinterest su Prima del Dopo di Noi" />
+              <div class="post-slide-body">
+                <span class="post-platform">Pinterest</span>
+                <h4>Autonomia e sicurezza senza errori fiscali</h4>
+                <p>Infografica sintetica su trust, diritti, Progetto di Vita e modelli pronti all'uso per le famiglie.</p>
+                <a href="https://pin.it/6S4Msd97H" target="_blank" rel="noopener" data-track="carousel-pin">Salva su Pinterest &rarr;</a>
+              </div>
+            </article>
+
+            <article class="post-slide">
+              <img src="assets/prima-del-dopo-di-noi-collage.jpg" alt="Discussione Reddit su Durante Noi e Dopo di Noi" />
+              <div class="post-slide-body">
+                <span class="post-platform">Reddit</span>
+                <h4>Il Dopo di Noi comincia nel Durante Noi</h4>
+                <p>Domande e confronti con i lettori su deleghe bancarie, Amministratore di Sostegno e Dossier Familiare d'Emergenza.</p>
+                <a href="https://www.reddit.com/u/Edoardo_Montanari_wr/s/8DUe66rp9c" target="_blank" rel="noopener" data-track="carousel-rd">Partecipa su Reddit &rarr;</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ -->
+    <section id="faq" class="section section--white">
+      <div class="container">
+        <span class="eyebrow">Domande frequenti</span>
+        <h2>Chiarimenti prima della lettura</h2>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button class="faq-trigger" aria-expanded="true">
+              <span>Serve avere conoscenze finanziarie o legali per capire i libri?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-content">
+              No.<br />Ogni istituto giuridico, fiscale e finanziario è spiegato partendo da esempi familiari quotidiani, evitando il gergo da addetti ai lavori e offrendo tabelle riassuntive pronte all'uso.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>I riferimenti normativi e fiscali sono aggiornati all'Italia?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-content">
+              Sì, i contenuti sono interamente basati sul quadro civilistico, fiscale e previdenziale italiano vigente nel 2026.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>Quale dei libri conviene leggere per primo?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-content">
+              Dipende dalla tua priorità attuale.<br />Per gestire il tuo capitale e preparare la pensione inizia da <strong>La stagione della longevità</strong>.<br />Per organizzare il passaggio generazionale e tutelare figli o eredi scegli <strong>Prima del Dopo di Noi</strong>.<br />Per l'assistenza pratica ai genitori anziani ti aspetta <strong>Genitori fragili</strong> non appena sarà pubblicato.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>Quando uscirà "Genitori fragili" e come posso essere avvisato?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-content">
+              Il volume è in fase di completamento.<br />Cliccando su "Segui" nella Pagina Autore su Amazon oppure seguendo i canali social ufficiali verrai avvisato il giorno della pubblicazione.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>I libri sostituiscono il parere di un notaio, commercialista o consulente?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-content">
+              No.<br />I manuali hanno finalità esclusivamente divulgativa ed educativa.<br />Servono proprio per capire come funzionano gli strumenti, evitare gli errori più comuni e arrivare al tavolo con banca, notaio, commercialista o patronato con le domande giuste.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>Meglio scegliere l'edizione cartacea o il formato Kindle?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-content">
+              Tabelle e schemi sono consultabili in entrambi i formati.<br />Il cartaceo è ideale se vuoi sottolineare, compilare le checklist a mano e tenere il manuale in casa come riferimento familiare.<br />Il formato Kindle è perfetto per iniziare subito a leggere da tablet o smartphone.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>Vengono considerate le differenze tra Regioni su sanità e contributi?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-content">
+              Sì.<br />Poiché sanità, rette e sostegni comunali variano sul territorio, i testi si ancorano sempre alle norme nazionali vigenti e indicano con chiarezza cosa verificare di persona presso ASL, Comune, CAF e patronato della propria città.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>Gli schemi e le checklist su questa pagina sono gli stessi dei libri?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-content">
+              No.<br />Gli strumenti online sono soltanto estratti introduttivi a scopo dimostrativo.<br />Nei libri trovi il corredo completo con checklist di fine capitolo, fogli di calcolo, matrici fiscali e tracce documentali pronte all'uso.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>Ha senso leggerli se in famiglia non c'è ancora un'emergenza?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-content">
+              È proprio il momento migliore.<br />Organizzare deleghe, liquidità, tutele e passaggi generazionali finché tutti sono presenti e lucidi evita scelte affrettate sotto pressione e blocchi operativi nei momenti delicati.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>Dove posso seguire gli aggiornamenti o porre domande sui temi trattati?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-content">
+              Puoi seguire i canali ufficiali su Facebook, Instagram, Pinterest e Reddit collegati in questa pagina.<br />Su Reddit sono attivi spazi dedicati al confronto e alle domande dei lettori.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 9. NOTA SULL'AUTORE -->
+    <section id="autore" class="section">
+      <div class="container">
+        <div class="resource-box" style="border-left: 4px solid var(--gold);">
+          <div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px;">
+            <div style="width: 72px; height: 72px; border-radius: 12px; overflow: hidden; flex-shrink: 0; border: 1px solid rgba(197, 155, 39, 0.45); box-shadow: var(--shadow-sm);">
+              <img src="assets/logo edoardo.jpg" alt="Emblema Edoardo Montanari" style="width: 100%; height: 100%; object-fit: cover;" />
+            </div>
+            <div style="flex: 1 1 280px;">
+              <span class="eyebrow" style="margin-bottom: 6px;">Nota sull'autore</span>
+              <h2 style="font-size: 1.45rem; margin-bottom: 10px;">Indipendenza editoriale e metodo pratico</h2>
+              <p style="margin: 0 0 12px;">
+                <strong>Edoardo Montanari</strong> è uno pseudonimo scelto per mantenere piena indipendenza editoriale.<br />I manuali della collana non sono collegati a banche, reti commerciali o prodotti finanziari e non offrono servizi di consulenza personalizzata.
+              </p>
+              <p style="margin: 0 0 18px;">
+                Ogni volume nasce per tradurre il quadro civilistico, previdenziale e fiscale italiano in schemi comprensibili, tabelle comparative e liste di controllo utilizzabili dalle famiglie prima che emergano le urgenze.
+              </p>
+              <a href="https://www.amazon.com/author/edoardo-montanari" target="_blank" rel="noopener" data-track="author-note-amazon" class="btn btn-outline">
+                visita la pagina autore su amazon
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Edoardo Montanari</div>
+          <p style="margin: 0 0 10px; color: rgba(229, 233, 240, 0.82);">
+            Manuali operativi di pianificazione patrimoniale, assistenza e tutela familiare.
+          </p>
+          <a class="footer-link" href="https://www.amazon.com/author/edoardo-montanari" target="_blank" rel="noopener" data-track="footer-author">
+            Visita la Pagina Autore ufficiale su Amazon &rarr;
+          </a>
+        </div>
+
+        <div>
+          <strong style="color: #FFFFFF; display: block; margin-bottom: 6px;">Canali ufficiali</strong>
+          <div class="footer-socials">
+            <a href="https://www.facebook.com/share/1AM3JhDWJr/" target="_blank" rel="noopener" data-track="footer-facebook">Facebook</a>
+            <a href="https://www.instagram.com/edoardo.montanari.wr?fqnt=Ynlyb2p1dTZwdWE2" target="_blank" rel="noopener" data-track="footer-instagram">Instagram</a>
+            <a href="https://pin.it/6S4Msd97H" target="_blank" rel="noopener" data-track="footer-pinterest">Pinterest</a>
+            <a href="https://www.reddit.com/u/Edoardo_Montanari_wr/s/8DUe66rp9c" target="_blank" rel="noopener" data-track="footer-reddit">Reddit</a>
+            <!-- <a href="https://tuonome.substack.com" target="_blank" rel="noopener" data-track="footer-substack">Substack</a> -->
+          </div>
+        </div>
+      </div>
+
+      <p class="footer-legal">
+        I contenuti di questo sito e dei libri citati hanno finalità esclusivamente divulgativa ed educativa e non costituiscono consulenza finanziaria, legale o fiscale personalizzata.<br />
+        <button type="button" id="open-privacy-modal" style="background: transparent; border: none; padding: 0; margin-top: 8px; color: var(--gold); font-family: inherit; font-size: 0.82rem; text-decoration: underline; cursor: pointer;">
+          Informativa Privacy &amp; Cookie
+        </button>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Modale Privacy & Cookie -->
+  <div class="modal-backdrop" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="privacy-title" style="margin: 0;">Informativa Privacy &amp; Cookie</h3>
+        <button class="modal-close" type="button" id="close-privacy-modal" aria-label="Chiudi">&times;</button>
+      </div>
+      <div style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.6; text-align: justify;">
+        <p style="margin-top: 0;">
+          <strong>1. Assenza di raccolta dati diretta</strong><br />
+          Questa pagina ha finalità esclusivamente informativa ed editoriale. Non contiene moduli di registrazione, né raccoglie indirizzi email o dati personali degli utenti.
+        </p>
+        <p>
+          <strong>2. Checklist e strumenti interattivi</strong><br />
+          Le caselle spuntate nelle checklist di autovalutazione funzionano esclusivamente in locale nella memoria temporanea del browser e non vengono trasmesse né salvate su alcun server esterno.
+        </p>
+        <p>
+          <strong>3. Cookie e tracciamento</strong><br />
+          Il sito non utilizza cookie di profilazione propri né attiva script pubblicitari o di analisi statistica di terze parti. Qualora in futuro venissero attivati strumenti statistici o newsletter esterne, l'informativa sarà aggiornata con eventuale richiesta di consenso preventivo.
+        </p>
+        <p style="margin-bottom: 0;">
+          <strong>4. Link esterni</strong><br />
+          I collegamenti verso Amazon e verso i canali social ufficiali (Facebook, Instagram, Pinterest, Reddit) rimandano a piattaforme esterne regolate dalle rispettive informative privacy.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modale Schemi di Sintesi -->
+  <div class="modal-backdrop" id="schemi-modal" role="dialog" aria-modal="true" aria-labelledby="schemi-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="schemi-title" style="margin: 0;">Schemi di Sintesi</h3>
+        <button class="modal-close" type="button" id="close-schemi-modal" aria-label="Chiudi">&times;</button>
+      </div>
+      <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0 0 12px; text-align: justify;">
+        Esempi dimostrativi estratti dalla collana: le tabelle complete, le simulazioni numeriche e i modelli operativi integrali sono contenuti nei manuali.
+      </p>
+
+      <div class="sc-tabs" role="tablist">
+        <button class="sc-tab" role="tab" aria-selected="true" aria-controls="msc-1">1. La stagione della longevità</button>
+        <button class="sc-tab" role="tab" aria-selected="false" aria-controls="msc-2">2. Prima del Dopo di Noi</button>
+        <button class="sc-tab" role="tab" aria-selected="false" aria-controls="msc-3">3. Genitori fragili</button>
+      </div>
+
+      <div class="sc-panel active" id="msc-1">
+        <p style="font-weight: 600; color: var(--navy); margin: 0;">Schema dei «Tre Secchi» nel decumulo</p>
+        <p class="tool-sub">Serve a suddividere il patrimonio in tre orizzonti temporali per non dover mai vendere gli investimenti in perdita durante i cali di mercato.</p>
+        <div class="sc-grid">
+          <div class="sc-card">
+            <h4>Secchio 1 — Liquidità (0–3 anni)</h4>
+            Cuscinetto di 18–36 mesi di spese scoperte su conti liberi o vincoli brevi. Protegge dal rischio sequenza evitando vendite forzate.
+          </div>
+          <div class="sc-card" style="border-top-color: var(--gold);">
+            <h4>Secchio 2 — Stabilità (3–10 anni)</h4>
+            Titoli obbligazionari a scadenza e strumenti prudenti per generare flussi prevedibili e rifornire il primo secchio.
+          </div>
+          <div class="sc-card" style="border-top-color: var(--sage);">
+            <h4>Secchio 3 — Crescita (10+ anni)</h4>
+            Quota orientata al lungo termine per difendere il potere d'acquisto dall'inflazione su 20–30 anni di longevità.
+          </div>
+        </div>
+        <a href="https://www.amazon.it/dp/B0HS8WFKHP" target="_blank" rel="noopener" data-track="modal-schema-book1" class="btn btn-gold">vai a la stagione della longevità</a>
+      </div>
+
+      <div class="sc-panel" id="msc-2">
+        <p style="font-weight: 600; color: var(--navy); margin: 0;">Matrice sintetica degli strumenti di tutela</p>
+        <p class="tool-sub">Serve a confrontare in un colpo solo quale strumento giuridico protegge meglio la persona fragile prima e dopo la scomparsa dei genitori.</p>
+        <div class="table-scroll" style="margin-bottom: 14px;">
+          <table class="compare-table" style="min-width: 480px; font-size: 0.85rem;">
+            <thead><tr><th>Strumento</th><th>Attivazione</th><th>Funzione chiave</th></tr></thead>
+            <tbody>
+              <tr><th>Testamento</th><td>Dopo il decesso</td><td>Regola le quote ereditarie, ma non copre l'incapacità in vita.</td></tr>
+              <tr><th>Vincolo ex art. 2645-ter</th><td>Subito (atto pubblico)</td><td>Separa immobili o beni registrati per un fine meritevole.</td></tr>
+              <tr><th>Trust / L. 112/2016</th><td>Subito (su misura)</td><td>Massima flessibilità su liquidità, immobili e tutele fiscali.</td></tr>
+              <tr><th>Amm. di Sostegno</th><td>Decreto del Giudice</td><td>Rappresentanza negli atti quotidiani con rendiconto periodico.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <a href="https://www.amazon.it/dp/B0HSQLSV5V" target="_blank" rel="noopener" data-track="modal-schema-book2" class="btn btn-sage">vai a prima del dopo di noi</a>
+      </div>
+
+      <div class="sc-panel" id="msc-3">
+        <p style="font-weight: 600; color: var(--navy); margin: 0;">Schema «Prime 48 Ore &amp; Borsa del Pronto Soccorso»</p>
+        <p class="tool-sub">Serve ad avere tutto l'occorrente clinico, burocratico e fiscale pronto prima che emerga un'urgenza ospedaliera o assistenziale.</p>
+        <div class="sc-grid">
+          <div class="sc-card">
+            <h4>1. Terapia e referti</h4>
+            Elenco farmaci con dosaggi e orari, allergie, ultima dimissione e copia DAT/AdS.
+          </div>
+          <div class="sc-card" style="border-top-color: var(--gold);">
+            <h4>2. Deleghe attive</h4>
+            Colloquio medico curante, accesso al Fascicolo Sanitario Elettronico e delega identità digitale INPS.
+          </div>
+          <div class="sc-card" style="border-top-color: var(--sage);">
+            <h4>3. Esenzioni e L. 104</h4>
+            Verifica su Tessera Sanitaria di E01–E04, patologie, invalidità, Legge 104 e accompagnamento.
+          </div>
+          <div class="sc-card" style="border-top-color: var(--slate);">
+            <h4>4. Conto dedicato</h4>
+            Spese tracciate per detrazioni al 19% / contributi badante e rendiconto mensile tra familiari.
+          </div>
+        </div>
+        <a href="https://www.amazon.com/author/edoardo-montanari" target="_blank" rel="noopener" data-track="modal-schema-book3" class="btn btn-slate">segui pagina autore per l'uscita</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modale Checklist Interattive -->
+  <div class="modal-backdrop" id="checklist-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modal-title" style="margin: 0;">Schede di Autovalutazione</h3>
+        <button class="modal-close" type="button" id="close-checklist-modal" aria-label="Chiudi">&times;</button>
+      </div>
+      <p class="cl-print-hide" style="font-size: 0.85rem; color: var(--text-muted); margin: 0 0 12px; text-align: justify;">
+        Check-up introduttivo in 5 punti: le checklist complete capitolo per capitolo, i fogli di calcolo e i fac-simile operativi sono disponibili nei libri.
+      </p>
+
+      <div class="cl-tabs" role="tablist">
+        <button class="cl-tab" role="tab" aria-selected="true" aria-controls="mcl-1">1. La stagione della longevità</button>
+        <button class="cl-tab" role="tab" aria-selected="false" aria-controls="mcl-2">2. Prima del Dopo di Noi</button>
+        <button class="cl-tab" role="tab" aria-selected="false" aria-controls="mcl-3">3. Genitori fragili</button>
+      </div>
+
+      <div class="cl-panel active" id="mcl-1">
+        <div class="print-only print-book-header">
+          <div class="print-author">Edoardo Montanari — Scheda di autovalutazione</div>
+          <h4 class="print-book-title">La stagione della longevità</h4>
+          <p class="print-book-sub">Guida strategica a patrimonio, fisco, welfare e nuovi stili di vita</p>
+        </div>
+        <div class="cl-meta" style="margin-bottom: 2px;"><span>Check-up pre-ritiro, liquidità e decumulo</span><span class="cl-print-hide" data-score="m1">0 su 5</span></div>
+        <p class="tool-sub">Serve a verificare in 2 minuti se liquidità, fondo pensione e casa sono già protetti per gli anni del ritiro.</p>
+        <div class="cl-progress"><div class="cl-bar" data-bar="m1"></div></div>
+        <div class="cl-list">
+          <label class="cl-item"><input type="checkbox" data-group="m1" /><span>Ho calcolato l'erosione dell'inflazione sul conto corrente e definito quanta liquidità tenere ferma oltre la soglia di sicurezza.</span></label>
+          <label class="cl-item"><input type="checkbox" data-group="m1" /><span>Ho previsto un cuscinetto di liquidità di 18–36 mesi separato dagli investimenti contro il rischio di sequenza.</span></label>
+          <label class="cl-item"><input type="checkbox" data-group="m1" /><span>Ho verificato fondo pensione, deducibilità fiscale, portabilità del contributo datoriale o eventuale accesso alla RITA.</span></label>
+          <label class="cl-item"><input type="checkbox" data-group="m1" /><span>Ho stimato i costi fissi della casa rispetto alla liquidità per evitare la trappola «house rich, cash poor».</span></label>
+          <label class="cl-item"><input type="checkbox" data-group="m1" /><span>Ho valutato come il patrimonio incide sull'ISEE del nucleo in vista di future spese sanitarie o assistenziali.</span></label>
+        </div>
+        <div class="cl-feedback" data-fb="m1">Spunta i controlli già completati per verificare il tuo grado di preparazione.</div>
+        <div class="print-only print-footer-note">
+          Estratto introduttivo tratto da <strong>La stagione della longevità</strong> (disponibile in cartaceo e Kindle su Amazon).<br />
+          Le checklist complete capitolo per capitolo, le tabelle di allocazione e gli schemi pratici sono contenuti nel manuale — Pagina Autore: <strong>amazon.com/author/edoardo-montanari</strong>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+          <a href="https://www.amazon.it/dp/B0HS8WFKHP" target="_blank" rel="noopener" data-track="modal-book1" class="btn btn-gold">vai a la stagione della longevità</a>
+          <button type="button" class="btn btn-outline" onclick="window.print()">stampa / salva pdf</button>
+        </div>
+      </div>
+
+      <div class="cl-panel" id="mcl-2">
+        <div class="print-only print-book-header">
+          <div class="print-author">Edoardo Montanari — Scheda di autovalutazione</div>
+          <h4 class="print-book-title">Prima del Dopo di Noi</h4>
+          <p class="print-book-sub">Come costruire oggi l'autonomia e la sicurezza economica di un figlio con disabilità, tra risparmi, trust e diritti</p>
+        </div>
+        <div class="cl-meta" style="margin-bottom: 2px;"><span>Check-up tutela familiare e passaggio generazionale</span><span class="cl-print-hide" data-score="m2">0 su 5</span></div>
+        <p class="tool-sub">Serve a individuare eventuali punti scoperti su deleghe bancarie, fabbisogno di lungo periodo e tutele per i familiari fragili.</p>
+        <div class="cl-progress"><div class="cl-bar" data-bar="m2"></div></div>
+        <div class="cl-list">
+          <label class="cl-item"><input type="checkbox" data-group="m2" /><span>Ho verificato quali conti o deleghe rischierebbero il blocco in caso di incapacità o successione.</span></label>
+          <label class="cl-item"><input type="checkbox" data-group="m2" /><span>Ho stimato il fabbisogno annuo netto della persona fragile su 30–50 anni, includendo accompagnamento o reversibilità.</span></label>
+          <label class="cl-item"><input type="checkbox" data-group="m2" /><span>Ho confrontato testamento, vincolo ex art. 2645-ter, affidamento fiduciario, trust e polizze in base al patrimonio.</span></label>
+          <label class="cl-item"><input type="checkbox" data-group="m2" /><span>Ho preparato un Dossier Familiare d'Emergenza con rapporti bancari, utenze e indicazioni chiare per chi subentra.</span></label>
+          <label class="cl-item"><input type="checkbox" data-group="m2" /><span>Ho chiarito il ruolo dei familiari nel Progetto di Vita e verificato le quote di legittima per prevenire liti ereditarie.</span></label>
+        </div>
+        <div class="cl-feedback" data-fb="m2">Spunta i controlli già completati per verificare il tuo grado di preparazione.</div>
+        <div class="print-only print-footer-note">
+          Estratto introduttivo tratto da <strong>Prima del Dopo di Noi</strong> (disponibile in cartaceo e Kindle su Amazon).<br />
+          Il foglio di calcolo del fabbisogno, la matrice fiscale dei veicoli e le tracce operative sono contenuti nel manuale — Pagina Autore: <strong>amazon.com/author/edoardo-montanari</strong>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+          <a href="https://www.amazon.it/dp/B0HSQLSV5V" target="_blank" rel="noopener" data-track="modal-book2" class="btn btn-sage">vai a prima del dopo di noi</a>
+          <button type="button" class="btn btn-outline" onclick="window.print()">stampa / salva pdf</button>
+        </div>
+      </div>
+
+      <div class="cl-panel" id="mcl-3">
+        <div class="print-only print-book-header">
+          <div class="print-author">Edoardo Montanari — Scheda di autovalutazione (Anteprima)</div>
+          <h4 class="print-book-title">Genitori fragili</h4>
+          <p class="print-book-sub">Organizzazione pratica, tutela giuridica e agevolazioni fiscali per la terza e quarta età</p>
+        </div>
+        <div class="cl-meta" style="margin-bottom: 2px;"><span>Check-up assistenza genitori anziani (Anteprima)</span><span class="cl-print-hide" data-score="m3">0 su 5</span></div>
+        <p class="tool-sub">Serve a controllare se hai già attivato deleghe sanitarie, esenzioni ticket e tutele lavorative prima che diventino urgenti.</p>
+        <div class="cl-progress"><div class="cl-bar" data-bar="m3"></div></div>
+        <div class="cl-list">
+          <label class="cl-item"><input type="checkbox" data-group="m3" /><span>Ho pronta la «Borsa del Pronto Soccorso» con farmaci, dosaggi, allergie, ultima dimissione e contatti medici.</span></label>
+          <label class="cl-item"><input type="checkbox" data-group="m3" /><span>Ho attivato autorizzazione al colloquio medico, accesso al Fascicolo Sanitario Elettronico e delega identità digitale INPS.</span></label>
+          <label class="cl-item"><input type="checkbox" data-group="m3" /><span>Ho controllato sul portale Tessera Sanitaria o FSE le esenzioni ticket attive (E01–E04, patologie o invalidità).</span></label>
+          <label class="cl-item"><input type="checkbox" data-group="m3" /><span>Ho verificato i requisiti per Legge 104, indennità di accompagnamento, permessi lavorativi, congedo o smart working.</span></label>
+          <label class="cl-item"><input type="checkbox" data-group="m3" /><span>Ho impostato un budget tracciato per pagare l'assistenza con strumenti detraibili/deducibili e rendicontazione tra familiari.</span></label>
+        </div>
+        <div class="cl-feedback" data-fb="m3">Spunta i controlli già completati per verificare il tuo grado di preparazione.</div>
+        <div class="print-only print-footer-note">
+          Anteprima tratta da <strong>Genitori fragili</strong> (in lavorazione / prossima uscita).<br />
+          La Scheda Terapia stampabile, l'agenda scadenze sanitarie e la mappa completa delle agevolazioni saranno disponibili nel manuale — Pagina Autore: <strong>amazon.com/author/edoardo-montanari</strong>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+          <a href="https://www.amazon.com/author/edoardo-montanari" target="_blank" rel="noopener" data-track="modal-book3" class="btn btn-slate">segui pagina autore per l'uscita</a>
+          <button type="button" class="btn btn-outline" onclick="window.print()">stampa / salva pdf</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Tab Switcher Anteprima Metodo
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    const tabPanels = document.querySelectorAll('.tab-panel');
+
+    tabButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const targetId = btn.getAttribute('aria-controls');
+        tabButtons.forEach((b) => b.setAttribute('aria-selected', 'false'));
+        tabPanels.forEach((p) => p.classList.remove('active'));
+        btn.setAttribute('aria-selected', 'true');
+        document.getElementById(targetId).classList.add('active');
+      });
+    });
+
+    // FAQ Accordion
+    const faqTriggers = document.querySelectorAll('.faq-trigger');
+    faqTriggers.forEach((trigger) => {
+      trigger.addEventListener('click', () => {
+        const item = trigger.closest('.faq-item');
+        const isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach((el) => {
+          el.classList.remove('open');
+          el.querySelector('.faq-trigger').setAttribute('aria-expanded', 'false');
+        });
+        if (!isOpen) {
+          item.classList.add('open');
+          trigger.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // Modali Checklist & Schemi con apertura diretta sulla scheda scelta
+    const modal = document.getElementById('checklist-modal');
+    const closeBtn = document.getElementById('close-checklist-modal');
+
+    function activateClTab(panelId) {
+      document.querySelectorAll('.cl-tab').forEach((t) => {
+        t.setAttribute('aria-selected', t.getAttribute('aria-controls') === panelId ? 'true' : 'false');
+      });
+      document.querySelectorAll('.cl-panel').forEach((p) => {
+        p.classList.toggle('active', p.id === panelId);
+      });
+    }
+
+    document.querySelectorAll('.open-cl-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activateClTab(btn.dataset.tab);
+        modal.classList.add('open');
+      });
+    });
+
+    if (modal && closeBtn) {
+      closeBtn.addEventListener('click', () => modal.classList.remove('open'));
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) modal.classList.remove('open');
+      });
+    }
+
+    const schemiModal = document.getElementById('schemi-modal');
+    const closeSchemiBtn = document.getElementById('close-schemi-modal');
+
+    function activateScTab(panelId) {
+      document.querySelectorAll('.sc-tab').forEach((t) => {
+        t.setAttribute('aria-selected', t.getAttribute('aria-controls') === panelId ? 'true' : 'false');
+      });
+      document.querySelectorAll('.sc-panel').forEach((p) => {
+        p.classList.toggle('active', p.id === panelId);
+      });
+    }
+
+    document.querySelectorAll('.open-schema-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activateScTab(btn.dataset.tab);
+        schemiModal.classList.add('open');
+      });
+    });
+
+    if (schemiModal && closeSchemiBtn) {
+      closeSchemiBtn.addEventListener('click', () => schemiModal.classList.remove('open'));
+      schemiModal.addEventListener('click', (e) => {
+        if (e.target === schemiModal) schemiModal.classList.remove('open');
+      });
+    }
+
+    document.querySelectorAll('.sc-tab').forEach((tab) => {
+      tab.addEventListener('click', () => activateScTab(tab.getAttribute('aria-controls')));
+    });
+
+    // Tabs & Progress inside Checklist Modal
+    document.querySelectorAll('.cl-tab').forEach((tab) => {
+      tab.addEventListener('click', () => activateClTab(tab.getAttribute('aria-controls')));
+    });
+
+    // Modale Privacy & Cookie
+    const privacyModal = document.getElementById('privacy-modal');
+    const openPrivacyBtn = document.getElementById('open-privacy-modal');
+    const closePrivacyBtn = document.getElementById('close-privacy-modal');
+
+    if (openPrivacyBtn && privacyModal && closePrivacyBtn) {
+      openPrivacyBtn.addEventListener('click', () => privacyModal.classList.add('open'));
+      closePrivacyBtn.addEventListener('click', () => privacyModal.classList.remove('open'));
+      privacyModal.addEventListener('click', (e) => {
+        if (e.target === privacyModal) privacyModal.classList.remove('open');
+      });
+    }
+
+    // Social Carousel arrows
+    const track = document.getElementById('social-carousel-track');
+    const prevBtn = document.getElementById('carousel-prev');
+    const nextBtn = document.getElementById('carousel-next');
+    if (track && prevBtn && nextBtn) {
+      prevBtn.addEventListener('click', () => track.scrollBy({ left: -300, behavior: 'smooth' }));
+      nextBtn.addEventListener('click', () => track.scrollBy({ left: 300, behavior: 'smooth' }));
+    }
+
+    document.querySelectorAll('.cl-item input').forEach((cb) => {
+      cb.addEventListener('change', () => {
+        cb.closest('.cl-item').classList.toggle('checked', cb.checked);
+        const grp = cb.dataset.group;
+        const all = document.querySelectorAll(`input[data-group="${grp}"]`);
+        const done = Array.from(all).filter((x) => x.checked).length;
+        const total = all.length;
+        document.querySelector(`[data-score="${grp}"]`).textContent = `${done} su ${total}`;
+        document.querySelector(`[data-bar="${grp}"]`).style.width = `${(done / total) * 100}%`;
+        const fb = document.querySelector(`[data-fb="${grp}"]`);
+        if (done === 0) {
+          fb.textContent = 'Spunta i controlli già completati per verificare il tuo grado di preparazione.';
+        } else if (done < total) {
+          fb.textContent = `Hai completato ${done} controlli su ${total}: restano ${total - done} punti su cui intervenire prima che diventino un'urgenza.`;
+        } else {
+          fb.textContent = 'Ottimo risultato: hai già presidiato tutti i punti chiave di questa scheda operativa.';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
